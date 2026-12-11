@@ -1,12 +1,12 @@
-"""Entry for make.fun bounty: One Line: The Moon's Review of Earth.
+"""Entry for make.fun bounty: Restart Required to Update: The Honest One-Line Popup.
 
-Writes exactly one review line to /output/entry.txt, falling back to
-./entry.txt on a local run. The Moon rates Earth three stars.
+Writes exactly one honest popup line to /output/entry.txt, falling back
+to ./entry.txt on a local run. The restart always picks its moment.
 """
 
 import os
 
-LINE = 'Earth: great oceans, dramatic weather, residents keep leaving trash in my yard and calling it a historic achievement. 3 stars.'
+LINE = "Restart required: we found a perfect moment — your 40 unsaved tabs, mid-sentence, no warning worth the name. Postpone and we'll ask again during your presentation."
 
 
 def main() -> None:
