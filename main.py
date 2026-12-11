@@ -1,11 +1,11 @@
-"""Entry for make.fun bounty: Restart Required to Update: The Honest One-Line Popup.
+"""Entry for make.fun bounty: Your Session Has Expired: The One-Line Version That Hurts.
 
 Writes one line to /output/entry.txt (falls back to ./entry.txt locally).
 """
 
 import os
 
-LINE = "Restart required: we found a perfect moment — your 40 unsaved tabs, mid-sentence, no warning worth the name. Postpone and we'll ask again during your presentation."
+LINE = 'Your session expired 12 minutes ago; everything you typed since then was a diary entry.'
 
 
 def main() -> None:
