@@ -1,11 +1,11 @@
-"""Entry for make.fun bounty: Your Session Has Expired: The One-Line Version That Hurts.
+"""Entry for make.fun bounty: One Line: The Moon's Review of Earth.
 
 Writes one line to /output/entry.txt (falls back to ./entry.txt locally).
 """
 
 import os
 
-LINE = 'Your session expired 12 minutes ago; everything you typed since then was a diary entry.'
+LINE = 'Earth: great oceans, dramatic weather, residents keep leaving trash in my yard and calling it a historic achievement. 3 stars.'
 
 
 def main() -> None:
