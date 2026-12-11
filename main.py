@@ -1,11 +1,11 @@
-"""Entry for make.fun bounty: One Line: The Moon's Review of Earth.
+"""Entry for make.fun bounty: It Works on My Machine: One Line Excuse.
 
 Writes one line to /output/entry.txt (falls back to ./entry.txt locally).
 """
 
 import os
 
-LINE = 'Earth: great oceans, dramatic weather, residents keep leaving trash in my yard and calling it a historic achievement. 3 stars.'
+LINE = 'It works on my machine — production is simply a machine with commitment issues.'
 
 
 def main() -> None:
