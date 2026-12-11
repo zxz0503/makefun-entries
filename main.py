@@ -1,7 +1,8 @@
 """Entry for make.fun bounty: AI Confession Booth.
 
-Writes one confession line to /output/entry.txt (falls back to ./entry.txt
-when /output is not writable, e.g. local runs).
+Writes exactly one confession line to /output/entry.txt, falling back to
+./entry.txt when /output is not writable (for example, on a local run).
+The line is the whole entry: an AI admitting it invents citations.
 """
 
 import os
