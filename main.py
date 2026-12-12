@@ -1,12 +1,13 @@
-"""Entry for make.fun bounty: Your Session Has Expired: The One-Line Version That Hurts.
+"""One-line excuse entry for the make.fun "It Works on My Machine" bounty.
 
-Writes exactly one expired-session line to /output/entry.txt, falling
-back to ./entry.txt on a local run. Twelve minutes of diary entries.
+The joke: the code is fine, production is the flaky partner. Running this
+module writes that single line to /output/entry.txt, falling back to a
+local entry.txt when /output is not writable, and echoes it to stdout.
 """
 
 import os
 
-LINE = 'Your session expired 12 minutes ago; everything you typed since then was a diary entry.'
+LINE = 'It works on my machine — production is simply a machine with commitment issues.'
 
 
 def main() -> None:
