@@ -1,28 +1,28 @@
-"""The message that stays in the drafts folder forever.
+"""A one-star review, filed by the wallet itself.
 
-One sentence, saved to the output file and printed. HR need not worry.
+The verdict lands in the output file and on screen. No refunds.
 """
 
 import os
 
-UNSENT = (
-    "Great news: I finished the report you asked for yesterday, "
-    "the one due tomorrow, and the one you'll remember asking for on Friday."
+REVIEW = (
+    "One star: he treats me like a vending machine with feelings, "
+    "feeding me receipts and asking where the money went."
 )
 
 
-def save_sentence() -> None:
-    """Persist the sentence, preferring the judges' output folder."""
-    target = os.path.join("/output", "entry.txt")
+def file_the_review() -> None:
+    """Store the review, aiming for the output folder first."""
+    destination = os.path.join("/output", "entry.txt")
     try:
         os.makedirs("/output", exist_ok=True)
-        with open(target, "w", encoding="utf-8") as sink:
-            sink.write(UNSENT)
+        with open(destination, "w", encoding="utf-8") as out:
+            out.write(REVIEW)
     except OSError:
-        with open("entry.txt", "w", encoding="utf-8") as sink:
-            sink.write(UNSENT)
+        with open("entry.txt", "w", encoding="utf-8") as out:
+            out.write(REVIEW)
 
 
 if __name__ == "__main__":
-    save_sentence()
-    print(UNSENT)
+    file_the_review()
+    print(REVIEW)
